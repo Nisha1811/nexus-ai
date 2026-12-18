@@ -1,0 +1,13 @@
+quarter,region,product,revenue_usd,operating_cost_usd,churn_rate_pct,support_tickets,deals_closed
+Q1-2026,NA,CloudSuite Enterprise,420000,195000,2.1,140,28
+Q1-2026,EMEA,CloudSuite Enterprise,310000,152000,2.4,115,19
+Q1-2026,APAC,DataPulse Analytics,185000,82000,1.5,64,22
+Q1-2026,NA,EdgeGuard Security,240000,118000,1.8,78,16
+Q2-2026,NA,CloudSuite Enterprise,445000,201000,2.0,132,31
+Q2-2026,EMEA,CloudSuite Enterprise,330000,158000,2.3,120,21
+Q2-2026,APAC,DataPulse Analytics,212000,89000,1.3,58,26
+Q2-2026,NA,EdgeGuard Security,255000,124000,1.9,82,17
+Q3-2026,NA,CloudSuite Enterprise,458000,205000,2.2,145,32
+Q3-2026,EMEA,CloudSuite Enterprise,270000,174000,4.8,210,12
+Q3-2026,APAC,DataPulse Analytics,264000,96000,1.1,52,33
+Q3-2026,NA,EdgeGuard Security,232000,129000,2.1,95,14
